@@ -18,7 +18,7 @@ export default function Navbar(){
                     <li className="font-medium text-[#16341C]" onClick={()=> document.getElementById("reviews").scrollIntoView({behavior: "smooth"})}>{language === "id" ? "Ulasan" : "Reviews"}</li>
                 </ol>
                 <CustomButton title={language === "id" ? "Hubungi Kami" : "Contact Us"} className={"mr-4 cursor-pointer"} href={"https://wa.me/6287890747852"} Target="_blank"/>
-                <select name="Bahasa" id="" className="bg-transparent rounded-lg px-2 py-1 text-[#1A2417] font-medium" onChange={e => setLanguage(e.target.value)}>
+                <select value={language} name="Bahasa" id="" className="bg-transparent rounded-lg px-2 py-1 text-[#1A2417] font-medium" onChange={e => setLanguage(e.target.value)}>
                     <option value="id">ID</option>
                     <option value="en">EN</option>
                 </select>

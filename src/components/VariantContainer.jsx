@@ -25,23 +25,6 @@ function VariantCarousel({selectedIndex, onSelect}) {
                     </div>
                 ))}
             </div>
-            <button
-        type="button"
-        onClick={() => emblaApi?.scrollPrev()}
-        className="absolute left-2 top-1/2 -translate-y-1/2 rounded-full p-2 shadow"
-        aria-label="Previous"
-      >
-        <ChevronLeft size={20} />
-      </button>
-
-      <button
-        type="button"
-        onClick={() => emblaApi?.scrollNext()}
-        className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full p-2 shadow"
-        aria-label="Next"
-      >
-        <ChevronRight size={20} />
-      </button>
         </div>
         </>
     );
