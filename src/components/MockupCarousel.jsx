@@ -14,7 +14,7 @@ export default function MockupCarousel() {
   return (
     <div
       ref={emblaRef}
-      className="overflow-hidden absolute -bottom-20 left-0 right-0 px-8"
+      className="overflow-hidden absolute -bottom-13 md:-bottom-20 left-0 right-0 px-8"
     >
       <div className="flex -ml-8">
         {mockup.map((item, index) => (
