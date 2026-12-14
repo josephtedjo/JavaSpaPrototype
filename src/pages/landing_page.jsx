@@ -33,7 +33,7 @@ export default function LandingPage(){
         />
         <div className="absolute top-[250px] left-8 w-[450px] z-10">
             <img src={WhiteLogo} alt="JavaSpa Logo" className="w-full h-auto" />
-            <p className="text-white pt-8 pl-4 text-lg">{language === "id" ? "Minyak pijat pertama di Indonesia dengan berbagai variant" : "Indonesia's first massage oil collection, rooted in Javanese tradition"}</p>
+            <p className="text-white pt-2 pl-4 text-lg">{language === "id" ? "Ritual perawatan turun-temurun" : "Timeless care rituals, passed down through generations"}</p>
             <CustomButton title={language === "id" ? "Lihat Produk" : "See Products"} className="bg-[#0E441B] ml-4 mt-4" to={"/maintenance"}/>
         </div>
       </div>
