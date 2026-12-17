@@ -25,7 +25,7 @@ useEffect(() => {
           <Route path="/" element={<LandingPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/product" element={<ProductPage />} />
-          <Route path="/Reviews" element={<ReviewPage />} />
+          <Route path="/reviews" element={<ReviewPage />} />
           <Route path="/maintenance" element={<MaintenancePage />} />
         </Routes>
     </PathContext.Provider>

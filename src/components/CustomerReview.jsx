@@ -23,20 +23,19 @@ export default function CustomerReview({language}) {
     if (items.length === 0) return null;
     console.log(items);
     
-    return (
-<div ref={emblaRef} className="mx-6 overflow-hidden">
+    return <div ref={emblaRef} className="mx-4 md:mx-3 lg:mx-18 overflow-hidden">
       <div className="flex">
         {items.map((item, index) => (
           <div
             key={index}
-            className="mr-10 shrink-0 cursor-pointer"
+            className="mr-4 md:mr-6 lg:mr-10 shrink-0 cursor-pointer"
             onClick={() => emblaApi?.scrollTo(index)}
           >
-            <div className="h-60 w-96 overflow-hidden rounded-xl bg-[#49301A] p-6 shadow-md">
-              <h3 className="text-xl font-semibold text-[#DBB98B]">{item.name}</h3>
+            <div className="h-52 md:h-56 lg:h-60 w-[85vw] sm:w-80 md:w-88 lg:w-96 overflow-hidden rounded-xl bg-[#49301A] p-4 md:p-5 lg:p-6 shadow-md">
+              <h3 className="text-lg md:text-xl lg:text-xl font-semibold text-[#DBB98B]">{item.name}</h3>
 
               {item.rate > 0 && (
-                <div className="mt-2 flex gap-0.5">
+                <div className="mt-1.5 md:mt-2 lg:mt-2 flex gap-0.5">
                   {STARS.map((n) => (
                     <Star
                       key={n}
@@ -51,10 +50,10 @@ export default function CustomerReview({language}) {
                 </div>
               )}
 
-              <p className="mt-4 line-clamp-6 text-lg text-[#F5DEBF]">{item.testimony}</p>
+              <p className="mt-3 md:mt-4 lg:mt-4 line-clamp-5 md:line-clamp-6 lg:line-clamp-6 text-sm md:text-base lg:text-lg text-[#F5DEBF]">{item.testimony}</p>
             </div>
           </div>
         ))}
       </div>
-    </div>    )
+    </div>
 }

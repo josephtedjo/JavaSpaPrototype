@@ -26,8 +26,8 @@ export default function AboutPage() {
     </div>
   </div>
 
-  {/* fade, on top of everything, pinned to the image's bottom edge */}
-  <div className="absolute top-[460px] left-0 w-full h-[500px] bg-[linear-gradient(to_bottom,transparent_12%,black_30%,black_45%,transparent_58%)] mb-12" />
+  {/* Bottom Gradient Overlay */}
+  <div className="absolute top-[480px] left-0 w-full h-[500px] bg-[linear-gradient(to_bottom,transparent_12%,black_30%,black_45%,transparent_58%)] mb-12" />
 </div>
 
 <div className="flex flex-col relative mx-18 my-12 items-center justify-center">
