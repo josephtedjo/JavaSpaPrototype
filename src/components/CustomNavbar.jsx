@@ -16,17 +16,22 @@ export default function Navbar(){
             <nav className="flex items-center justify-between">
                 <Link to={"/"}><img src={logo} alt="Logo" className="mr-16 w-17 cursor-pointer" onClick={() => {setPath("/") }}/></Link>
                 <ol className="flex items-center gap-12 mr-12">
-                    <li className={`font-medium text-[#16341C] cursor-pointer hover:underline hover:decoration-[#404A15] hover:decoration-2 transition-all ${path === "/about" ? "underline font-bold" : ""}`}>
-                        <Link to={"/about"} onClick={() => {setPath("/about") }}>
-                            {language === "id" ? "Tentang" : "About"}
+                    <li className={`font-medium text-[#16341C] cursor-pointer ml-12 hover:underline hover:decoration-[#404A15] hover:decoration-2 transition-all `}>
+                        <Link to={"/"} onClick={() => {setPath("/") }}>
+                            {language === "id" ? "Beranda" : "Home"}
                         </Link>
                     </li>
-                    <li className={`font-medium text-[#16341C] cursor-pointer hover:underline hover:decoration-[#404A15] hover:decoration-2 transition-all ${path === "/product" ? "underline font-bold" : ""}`}>
+                    <li className={`font-medium text-[#16341C] align-center cursor-pointer hover:underline hover:decoration-[#404A15] hover:decoration-2 transition-all `}>
+                        <Link to={"/about"} onClick={() => {setPath("/about") }}>
+                            {language === "id" ? "Tentang Kami" : "About Us"}
+                        </Link>
+                    </li>
+                    <li className={`font-medium text-[#16341C] cursor-pointer hover:underline hover:decoration-[#404A15] hover:decoration-2 transition-all `}>
                         <Link to={"/product"} onClick={() => {setPath("/product") }}>
                             {language === "id" ? "Produk" : "Products"}
                         </Link>
                     </li>
-                    <li className={`font-medium text-[#16341C] cursor-pointer hover:underline hover:decoration-[#404A15] hover:decoration-2 transition-all ${path === "/reviews" ? "underline font-bold" : ""}`}>
+                    <li className={`font-medium text-[#16341C] cursor-pointer hover:underline hover:decoration-[#404A15] hover:decoration-2 transition-all `}>
                         <Link to={"/reviews"} onClick={() => {setPath("/reviews") }}>
                             {language === "id" ? "Ulasan" : "Reviews"}
                         </Link>

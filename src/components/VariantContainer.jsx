@@ -13,7 +13,7 @@ function VariantCarousel({selectedIndex, onSelect}) {
     return (
         <>
         <div className="overflow-hidden" ref={emblaRef}>
-           <div className="flex gap-3 ml-2">
+           <div className={`flex gap-3 ml-2 justify-center`}>
                 {variant.map((item, index) => (
                     <div key={index} className="relative shrink-0 cursor-pointer" onClick={() => {
                         onSelect(index);
@@ -51,7 +51,7 @@ export default function VariantContainer() {
                     className="block transition-transform duration-200 ease-out group-hover:scale-150 shadow-2xl" 
                     />
             </div>
-        <VariantCarousel selectedIndex={selectedIndex} onSelect={setSelectedIndex} />
+        <VariantCarousel selectedIndex={selectedIndex} onSelect={setSelectedIndex} className/>
         </div>
     );
 }

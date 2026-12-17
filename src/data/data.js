@@ -77,5 +77,13 @@ export const review = [
     riviu: "Hangatnya pas di kulit saat dipijat, bikin otot bahu dan punggung yang kaku cepat lemas tanpa rasa panas berlebihan."
   },
 ]
+
+export const Links = {
+  Shopee: "https://s.shopee.co.id/9fN95dYp7s?share_channel_code=1",
+  Instagram: "https://www.instagram.com/javaspa.official?gwpx=czJrcnZ4bDNhNzZ5",
+  Whatsapp: "https://wa.me/6287890747852",
+  Maps: "https://www.google.com/maps/place/dragon+prima+farma/data=!4m2!3m1!1s0x2e70f3210a148b45:0xf98eb98bf75f392b?sa=X&ved=1t:242&ictx=111",
+  Mail: "mailto:info@javaspa.co.id"
+}
  
 

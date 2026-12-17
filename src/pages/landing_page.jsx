@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import HeroImage from "../assets/HeroBGImage.png"
 import WhiteLogo from "../assets/JavaSpa Logo Putih.png"
-import {review} from "../data/data.js"
+import {review, Links} from "../data/data.js"
 import MockupCarousel from "../components/MockupCarousel.jsx";
 import CustomButton from "../components/CustomButton.jsx";
 import Stats from "../components/Stats.jsx";
@@ -47,8 +47,8 @@ export default function LandingPage(){
     {/* About Javaspa */}
 
       <div id="about" className="relative z-10 mt-16 top-36  items-center justify-center flex flex-col mb-24">
-        <h1 className="text-6xl text-center text-black mb-36 text-[#49301A]">{language === "id" ? "Tentang JavaSpa" : "About JavaSpa"}</h1>
-        <p className="text-2xl w-2/3 mr-14 text-center mb-20 text-[#49301A]"> {language === "id" ? "JavaSpa adalah body care modern Indonesia yang lahir dari warisan kecantikan Jawa. Kami percaya perawatan diri bukan sekadar rutinitas, melainkan ritual kecil yang menenangkan, dan sudah dijaga dari generasi ke generasi lewat sentuhan, aroma bunga, dan bahan alami." : "JavaSpa is a modern Indonesian body care brand born from timeless Javanese beauty traditions. We believe that self-care should never feel like a chore—it is a sacred, restorative ritual passed down through generations through healing touch, captivating floral aromas, and pure botanical ingredients."}</p>
+        <h1 className="text-6xl text-center text-black mb-15 text-[#49301A]">{language === "id" ? "Tentang JavaSpa" : "About JavaSpa"}</h1>
+        <p className="text-xl w-2/3 mr-14 text-center mb-12 text-[#49301A]"> {language === "id" ? "JavaSpa adalah body care modern Indonesia yang lahir dari warisan kecantikan Jawa. Kami percaya perawatan diri bukan sekadar rutinitas, melainkan ritual kecil yang menenangkan, dan sudah dijaga dari generasi ke generasi lewat sentuhan, aroma bunga, dan bahan alami." : "JavaSpa is a modern Indonesian body care brand born from timeless Javanese beauty traditions. We believe that self-care should never feel like a chore—it is a sacred, restorative ritual passed down through generations through healing touch, captivating floral aromas, and pure botanical ingredients."}</p>
         <CustomButton title={language === "id" ? "Selengkapnya" : "Read More"} className={"items-center"} to={"/maintenance"}/>
       </div>
 
@@ -67,13 +67,13 @@ export default function LandingPage(){
       {/* Variant  */}
 
       <div id="products" className={"relative mt-12 pt-12 mx-18 pb-20 "}>
-        <h1 className="text-6xl text-center text-[#49301A] mb-36">Massage Oil</h1>
+        <h1 className="text-6xl text-center text-[#49301A] mb-15">Massage Oil</h1>
         <div className="flex flex-row gap-12">
-          <div className="w-[430px] shrink-0">
+          <div className="w-[650px] shrink-0">
             <VariantContainer />
           </div>
           <div className="flex flex-col self-center">
-            <h4 className={`text-4xl text-start text-[#49301A] mb-14 ${language === "id" ? "-mt-30" : "-mt-17"}`}>{language === "id" ? "Manjakan Diri dengan Sentuhan Jawa" : "Indulge in the Warmth of Javanese Rituals"}</h4>
+            <h4 className={`text-4xl text-start text-[#49301A] mb-14 ${language === "id" ? "-mt-30" : "-mt-17"}`}>{language === "id" ? "Tersedia Untuk Berbagai Macam Varian Aroma" : "Available In Many Scents"}</h4>
             {language === "id" ?
                   (<p className="text-[#757575] text-start mb-20 text-xl text-md text-[#49301A]"> JavaSpa Massage Oil adalah minyak pijat bernuansa alami yang terinspirasi dari warisan kecantikan Jawa. Teksturnya lembut dan mudah meluncur di kulit, cocok untuk memijat bahu, leher, lengan, atau seluruh tubuh. Setiap tetesnya dirancang untuk mengubah rutinitas harian menjadi ritual kecil yang menenangkan. </p>) :
                   (<p className="text-[#757575] text-start mb-20 text-xl text-md text-[#49301A]"> Inspired by royal Javanese wellness traditions, JavaSpa Massage Oil is a botanical blend crafted to melt away tension on contact. Its silky, lightweight formula glides effortlessly across your skin—ideal for easing tight shoulders, neck, arms, or indulging in a full-body massage. Every drop is designed to turn an ordinary evening into a five-star spa escape at home. </p>)
@@ -110,11 +110,11 @@ export default function LandingPage(){
           <img src={BGEnding} alt="" />
           <div className="absolute z-10 inset-0 flex flex-col items-center justify center">
             {language === "id" ? (
-              <h1 className="text-7xl text-center text-white mt-65 mb-4 text-[#F5DEBF]">Siap Merasakan <br /> Kenikmatan JavaSpa?</h1>
+              <h1 className="text-7xl text-center text-white mt-50 mb-4 text-[#F5DEBF]">Siap Merasakan <br /> Kenikmatan JavaSpa?</h1>
             ) : (
               <h1 className="text-7xl text-center text-white mt-65 mb-4 text-[#F5DEBF]">Ready to <br /> Experience JavaSpa?</h1>
             )}
-            <CustomButton title={language === "id" ? "Belanja Sekarang" : "Shop Now"} className={"w-fit"} href={"https://s.shopee.co.id/9fN95dYp7s?share_channel_code=1" } Target="_blank"/>
+            <CustomButton title={language === "id" ? "Belanja Sekarang" : "Shop Now"} className={"w-fit"} href={Links.Shopee} Target="_blank"/>
           </div>
         </div>
       </div>

@@ -2,6 +2,7 @@ import React from "react";
 import logo from "../assets/logoJavaSpa.png"
 import { Phone, Mail, MapPin} from "lucide-react"
 import { SiInstagram, SiShopee } from "@icons-pack/react-simple-icons";
+import { Links } from "../data/data.js";
 
 function ContactInfo({ icon, text, href, ...props }) {
     return (
@@ -20,19 +21,19 @@ export default function CustomFooter() {
                 <ContactInfo 
                     icon={<Phone className="h-5 w-5 text-gray-600 mr-4" />}
                     text="+62 878-9074-7852"
-                    href={"https://wa.me/6287890747852"}
+                    href={Links.Whatsapp}
                     target="_blank"
                     />
                 <ContactInfo 
                     icon={<Mail className="h-5 w-5 text-gray-600 mr-4" />}
                     text="info@javaspa.co.id"
-                    href={"mailto:info@javaspa.co.id"}
+                    href={Links.Mail}
                     target="_blank"
                     />
                 <ContactInfo
                     icon={<MapPin className="h-5 w-5 text-gray-600 mr-4" />}
                     text={`Jalan Raya Kaligawe KM 3 No 93, Muktiharjo Lor, Genuk, Kota Semarang, Jawa Tengah, 50111`}
-                    href={"https://www.google.com/maps/place/dragon+prima+farma/data=!4m2!3m1!1s0x2e70f3210a148b45:0xf98eb98bf75f392b?sa=X&ved=1t:242&ictx=111"}
+                    href={Links.Maps}
                     />
             </div>
             <div className="flex flex-col pt-4 pb-4">
@@ -40,7 +41,7 @@ export default function CustomFooter() {
                 <div className="flex flex-row mb-8 mt-6">
                     <div className="flex items-center gap-7">
                         <a
-                          href="https://www.instagram.com/javaspa.official?gwpx=czJrcnZ4bDNhNzZ5"
+                          href={Links.Instagram}
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label="JavaSpa Instagram"
@@ -49,7 +50,7 @@ export default function CustomFooter() {
                         <SiInstagram className="h-7 w-7" />
                         </a>
                         <a
-                          href="https://shopee.co.id/javaspa_official"
+                          href={Links.Shopee}
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label="JavaSpa Shopee"
