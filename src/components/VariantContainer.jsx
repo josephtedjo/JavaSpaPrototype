@@ -42,7 +42,7 @@ export default function VariantContainer() {
   };
 
     return (
-        <div className="max-w-7xl items-center">
+        <div className={`max-w-7xl items-center`}>
             <div onMouseMove={handleMove} className="group mx-auto mb-4 w-fit cursor-pointer overflow-hidden rounded-xl">
                 <img 
                     src={variant[selectedIndex].img} 
@@ -51,7 +51,7 @@ export default function VariantContainer() {
                     className="block transition-transform duration-200 ease-out group-hover:scale-150 shadow-2xl" 
                     />
             </div>
-        <VariantCarousel selectedIndex={selectedIndex} onSelect={setSelectedIndex} className/>
+        <VariantCarousel selectedIndex={selectedIndex} onSelect={setSelectedIndex} />
         </div>
     );
 }

@@ -5,6 +5,7 @@ import { useContext } from "react";
 import { Link } from 'react-router-dom';
 import { LanguageContext } from "../LanguageContext";
 import { PathContext } from "../PathContext";
+import {PhoneIcon} from "lucide-react";
 
 export default function Navbar(){
 
@@ -23,7 +24,7 @@ export default function Navbar(){
                     </li>
                     <li className={`font-medium text-[#16341C] align-center cursor-pointer hover:underline hover:decoration-[#404A15] hover:decoration-2 transition-all `}>
                         <Link to={"/about"} onClick={() => {setPath("/about") }}>
-                            {language === "id" ? "Tentang Kami" : "About Us"}
+                            {language === "id" ? "Tentang" : "About"}
                         </Link>
                     </li>
                     <li className={`font-medium text-[#16341C] cursor-pointer hover:underline hover:decoration-[#404A15] hover:decoration-2 transition-all `}>
@@ -37,7 +38,7 @@ export default function Navbar(){
                         </Link>
                     </li>
                 </ol>
-                <CustomButton title={language === "id" ? "Hubungi Kami" : "Contact Us"} className={"mr-4 cursor-pointer"} href={"https://wa.me/6287890747852"} target="_blank"/>
+                <CustomButton icon={<PhoneIcon size={18}/>} title={language === "id" ? "Hubungi Kami" : "Contact Us"} className={`mr-4 cursor-pointer text-center ${language === "id" ? "w-60" : "w-58"}`} href={"https://wa.me/6287890747852"} target="_blank"/>
                 <select value={language} name="Bahasa" id="" className="bg-transparent rounded-lg px-2 py-1 text-[#1A2417] font-medium" onChange={e => setLanguage(e.target.value)}>
                     <option value="id">ID</option>
                     <option value="en">EN</option>

@@ -1,19 +1,17 @@
-import React, { useState } from "react";
-import HeroImage from "../assets/HeroBGImage.png"
+import HeroImage from "../assets/[JavaSpa] Cover Landing Page.png"
 import WhiteLogo from "../assets/JavaSpa Logo Putih.png"
-import {review, Links} from "../data/data.js"
+import {Links} from "../data/data.js"
 import MockupCarousel from "../components/MockupCarousel.jsx";
 import CustomButton from "../components/CustomButton.jsx";
 import Stats from "../components/Stats.jsx";
-import Counter from "../data/Counter.jsx";
 import { LanguageContext } from "../LanguageContext.jsx";
-import massageoil from "../assets/MassageOil1.png"
 import { useContext } from "react";
 import VariantContainer from "../components/VariantContainer.jsx";
 import BGVariant from "../assets/ReviewBG.png";
-import BGEnding from "../assets/EndingBG.png";
 import CustomerReview from "../components/CustomerReview.jsx";
 import CustomFooter from "../components/CustomFooter.jsx";
+import { SiShopee } from "@icons-pack/react-simple-icons";
+import { mockup } from "../data/data.js";
 
 
 export default function LandingPage(){
@@ -33,11 +31,12 @@ export default function LandingPage(){
         />
         <div className="absolute top-[250px] left-8 w-[450px] z-10">
             <img src={WhiteLogo} alt="JavaSpa Logo" className="w-full h-auto" />
-            <p className="text-white pt-2 pl-4 text-lg">{language === "id" ? "Ritual perawatan turun-temurun" : "Timeless care rituals, passed down through generations"}</p>
-            <CustomButton title={language === "id" ? "Lihat Produk" : "See Products"} className="bg-[#0E441B] ml-4 mt-4" to={"/maintenance"}/>
+            <p className="text-white pt-2 pl-4 text-lg shadow-lg">{language === "id" ? "Ritual perawatan turun-temurun" : "Timeless care rituals, passed down through generations"}</p>
+            <CustomButton title={language === "id" ? "Lihat Produk" : "See Products"} className="ml-4 mt-4" to={"/maintenance"}/>
         </div>
+        <div className="absolute w-1/4 h-[800px] bg-gradient-to-r from-black/90 via-black/50 to-transparent" />
       </div>
-      {/* Gradient Overlay */}
+      {/* Gradient Overlay */}  
       <div className="absolute top-[460px] left-0 w-full h-[800px] bg-[linear-gradient(to_bottom,transparent_12%,black_30%,black_45%,transparent_58%)] mb-12" />
       <MockupCarousel />
       <div className="text-black">
@@ -73,7 +72,7 @@ export default function LandingPage(){
             <VariantContainer />
           </div>
           <div className="flex flex-col self-center">
-            <h4 className={`text-4xl text-start text-[#49301A] mb-14 ${language === "id" ? "-mt-30" : "-mt-17"}`}>{language === "id" ? "Tersedia Untuk Berbagai Macam Varian Aroma" : "Available In Many Scents"}</h4>
+            <h4 className={`text-6xl text-start text-[#49301A] mb-14 ${language === "id" ? "-mt-30" : "-mt-17"}`}>{language === "id" ? "Tersedia Untuk Berbagai Macam Varian Aroma" : "Available In Many Scents"}</h4>
             {language === "id" ?
                   (<p className="text-[#757575] text-start mb-20 text-xl text-md text-[#49301A]"> JavaSpa Massage Oil adalah minyak pijat bernuansa alami yang terinspirasi dari warisan kecantikan Jawa. Teksturnya lembut dan mudah meluncur di kulit, cocok untuk memijat bahu, leher, lengan, atau seluruh tubuh. Setiap tetesnya dirancang untuk mengubah rutinitas harian menjadi ritual kecil yang menenangkan. </p>) :
                   (<p className="text-[#757575] text-start mb-20 text-xl text-md text-[#49301A]"> Inspired by royal Javanese wellness traditions, JavaSpa Massage Oil is a botanical blend crafted to melt away tension on contact. Its silky, lightweight formula glides effortlessly across your skin—ideal for easing tight shoulders, neck, arms, or indulging in a full-body massage. Every drop is designed to turn an ordinary evening into a five-star spa escape at home. </p>)
@@ -107,14 +106,15 @@ export default function LandingPage(){
       {/* Ending */}
       <div className="relative">
         <div className="flex">
-          <img src={BGEnding} alt="" />
+          <img src={mockup[7].img} alt=""  className="h-[550px] w-full object-cover"/>
+          <div className="absolute bg-black/50 z-10 inset-0"></div>
           <div className="absolute z-10 inset-0 flex flex-col items-center justify center">
             {language === "id" ? (
               <h1 className="text-7xl text-center text-white mt-50 mb-4 text-[#F5DEBF]">Siap Merasakan <br /> Kenikmatan JavaSpa?</h1>
             ) : (
               <h1 className="text-7xl text-center text-white mt-65 mb-4 text-[#F5DEBF]">Ready to <br /> Experience JavaSpa?</h1>
             )}
-            <CustomButton title={language === "id" ? "Belanja Sekarang" : "Shop Now"} className={"w-fit"} href={Links.Shopee} Target="_blank"/>
+            <CustomButton title={language === "id" ? "Belanja Sekarang" : "Shop Now"} className={"w-fit"} href={Links.Shopee} target="_blank"/>
           </div>
         </div>
       </div>
