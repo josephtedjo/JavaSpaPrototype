@@ -10,17 +10,14 @@ import MaintenancePage from './pages/maintenance_page'
 import { LanguageContext } from './LanguageContext';
 import { PathContext } from './PathContext';
 import CustomFooter from './components/CustomFooter';
+import ScrollToTop from './components/ScrollToTop';
 
 function AppContent() {
   const location = useLocation();
-  const [currentPath, setCurrentPath] = useState(location.pathname);
+  const currentPath = location.pathname;
 
-useEffect(() => {
-  setCurrentPath(location.pathname);
-}, [location.pathname])
-  
   return (
-    <PathContext.Provider value={{currentPath, setCurrentPath}}>
+    <PathContext.Provider value={{currentPath}}>
       <Navbar />
         <Routes>
           <Route path="/" element={<LandingPage />} />
@@ -54,6 +51,7 @@ export default function App() {
     <LanguageContext.Provider value={{language, setLanguage}}>
       <div>
         <BrowserRouter>
+        <ScrollToTop />
           <AppContent />
         </BrowserRouter>
       </div>
