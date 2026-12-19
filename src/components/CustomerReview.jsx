@@ -23,7 +23,7 @@ export default function CustomerReview({language}) {
     if (items.length === 0) return null;
     console.log(items);
     
-    return <div ref={emblaRef} className="mx-4 md:mx-3 lg:mx-18 overflow-hidden">
+    return <div ref={emblaRef} className="mx-4 md:mx-1 lg:mx-2 overflow-hidden">
       <div className="flex">
         {items.map((item, index) => (
           <div

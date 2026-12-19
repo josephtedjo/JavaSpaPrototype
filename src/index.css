@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  font-family: Montserrat ,system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: Montserrat,system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
 
@@ -10,13 +10,12 @@
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
+  color: #49301A;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-li{
-  color: #49301A;
-}
+
 
 a {
   font-weight: 500;
@@ -38,11 +37,11 @@ h2 {
   font-family: Adobe Garamond Pro;
 }
 
+
 h4 {
   font-family: Adobe Garamond Pro;
   line-height: 1.1;
 }
-
 
 
 button {
@@ -62,12 +61,14 @@ button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
 
-select{
-  color: #49301A;
+
+
+html {
+  -webkit-text-size-adjust: 100%; /* stops iPhone Safari from resizing text */
 }
 
-option {
-  color: #49301A;
+input, textarea {
+  font: inherit; /* form fields don't inherit the page font by default */
 }
 
 

@@ -116,7 +116,7 @@ export default function TestimonyForm({ onNotify }) {
                         rows={4}
                         value={value.testimony}
                         onChange={handleChange}
-                        placeholder={language === "id" ? "Apa yang ada di pikiran anda?" : "What is on your mind?"}
+                        placeholder={language === "id" ? "Bagaimana pengalaman anda dengan produk JavaSpa?" : "How was your experience with JavaSpa product?"}
                         required
                         className="w-full rounded-lg border border-[#49301A]/30 px-3 md:px-4 py-2.5 md:py-3 text-sm md:text-base bg-white text-black resize-y"
                     />

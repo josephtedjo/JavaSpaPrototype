@@ -30,7 +30,7 @@ export default function LandingPageCopy(){
           alt="JavaSpa Hero"
           className="w-full h-full object-cover object-[70%_center] md:object-center"
         />
-        <div className="absolute top-[150px] md:top-[380px] lg:top-[270px] left-4 md:left-8 w-[220px] sm:w-[260px] md:w-[360px] lg:w-[450px] z-10">
+        <div className="absolute top-[150px] md:top-[250px] lg:top-[270px] left-4 md:left-8 w-[220px] sm:w-[260px] md:w-[360px] lg:w-[450px] z-10">
             <img src={WhiteLogo} alt="JavaSpa Logo" className="w-full h-auto" />
             <p className="text-white pt-2 pl-1 md:pl-4 text-xs sm:text-sm md:text-base lg:text-lg drop-shadow">{language === "id" ? "Ritual perawatan turun-temurun" : "Timeless care rituals, passed down through generations"}</p>
             <CustomButton title={language === "id" ? "Lihat Produk" : "See Products"} className="ml-1 md:ml-4 mt-3 md:mt-4 text-xs sm:text-sm md:text-base" to={"/product"}/>
@@ -94,22 +94,40 @@ export default function LandingPageCopy(){
       </div>
 
       {/* Reviews */}
-<div id="reviews" className="relative">
-        <div className="flex">
-          <img src={BGVariant} alt="" className="w-full h-full object-cover object-center min-h-[560px] md:m-h-[600px] lg:min-h-0" />
-          <div className="absolute z-10 w-full px-4 md:px-8 lg:px-0">
-            <h1 className="text-3xl md:text-5xl lg:text-6xl text-center text-[#F5DEBF] mt-12 md:mt-20 lg:mt-30 mb-2">
-              {language === "id" ? ("Apa Kata Mereka Tentang JavaSpa?") : ("What They Say About JavaSpa?")}
-            </h1>
-            <p className="text-white text-center text-base md:text-lg lg:text-xl mb-10 md:mb-16 lg:mb-21">{language === "id" ? "Customer sudah mencoba produk kami dan sudah terbukti hasilnya." : "Experienced by our community—loved for the results."}</p>
-            <CustomerReview  language={language}/>
-            <div className="w-full flex items-center justify-center mt-6 md:mt-7 lg:mt-8">
-              <CustomButton title={language === "id" ? "Cari kami disini" : "Find Us Here"} className={"w-fit bg-[#EE4D2D] hover:scale-105 duration-200 hover:bg-[#f06f52]"} icon={<SiShopee className="w-5 h-5 md:w-6 md:h-6"/>} target="_blank" href={Links.Shopee}/>
-            </div>
-          </div>
-        </div>
-      </div>
+<div id="reviews" className="relative overflow-hidden">
+  {/* Background Image fills whatever height the content needs */}
+  <img
+    src={BGVariant}
+    alt=""
+    className="absolute inset-0 w-full h-full object-cover md:object-fill object-center"
+  />
 
+  {/* Content sits in normal flow and pushes the section height naturally */}
+  <div className="relative z-10 w-full px-4 md:px-10 lg:px-16 py-12 md:py-16 lg:py-24">
+    <h1 className="text-3xl md:text-5xl lg:text-6xl text-center text-[#F5DEBF] mb-2">
+      {language === "id"
+        ? "Apa Kata Mereka Tentang JavaSpa?"
+        : "What They Say About JavaSpa?"}
+    </h1>
+    <p className="text-white text-center text-base md:text-lg lg:text-xl mb-10 md:mb-14 lg:mb-16">
+      {language === "id"
+        ? "Customer sudah mencoba produk kami dan sudah terbukti hasilnya."
+        : "Experienced by our community—loved for the results."}
+    </p>
+
+    <CustomerReview language={language} />
+
+    <div className="w-full flex items-center justify-center mt-8 md:mt-10">
+      <CustomButton
+        title={language === "id" ? "Cari kami disini" : "Find Us Here"}
+        className="w-fit bg-[#EE4D2D] hover:scale-105 duration-200 hover:bg-[#f06f52]"
+        icon={<SiShopee className="w-5 h-5 md:w-6 md:h-6" />}
+        target="_blank"
+        href={Links.Shopee}
+      />
+    </div>
+  </div>
+</div>
       {/* Ending */}
 <div className="relative">
         <div className="flex">
@@ -126,10 +144,6 @@ export default function LandingPageCopy(){
         </div>
       </div>
       
-      {/* Footer */}
-      <div className="pb-24 md:pb-0">
-        <CustomFooter />
-      </div>
 </>
     )
 }

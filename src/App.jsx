@@ -9,6 +9,7 @@ import AboutPage from './pages/about_page'
 import MaintenancePage from './pages/maintenance_page'
 import { LanguageContext } from './LanguageContext';
 import { PathContext } from './PathContext';
+import CustomFooter from './components/CustomFooter';
 
 function AppContent() {
   const location = useLocation();
@@ -28,6 +29,7 @@ useEffect(() => {
           <Route path="/reviews" element={<ReviewPage />} />
           <Route path="/maintenance" element={<MaintenancePage />} />
         </Routes>
+        <CustomFooter />
     </PathContext.Provider>
   )
 }
